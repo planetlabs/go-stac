@@ -3,8 +3,8 @@ module github.com/planetlabs/go-stac
 go 1.25.0
 
 require (
-	github.com/Masterminds/semver/v3 v3.4.0
-	github.com/dlclark/regexp2 v1.11.5
+	github.com/Masterminds/semver/v3 v3.5.0
+	github.com/dlclark/regexp2 v1.12.0
 	github.com/go-logr/logr v1.4.3
 	github.com/go-logr/zapr v1.3.0
 	github.com/go-viper/mapstructure/v2 v2.5.0
@@ -15,7 +15,7 @@ require (
 	github.com/stretchr/testify v1.11.1
 	github.com/tschaub/retry v1.0.0
 	github.com/urfave/cli/v2 v2.27.7
-	go.uber.org/zap v1.27.1
+	go.uber.org/zap v1.28.0
 	golang.org/x/sync v0.20.0
 )
 
